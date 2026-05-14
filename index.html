@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Presupuesto Marketing - PixelLab</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <form id="marketingForm">
+        <h2>Calculadora de Presupuesto de Marketing Digital</h2>
+        <p class="subtitle">Agencia PixelLab</p>
+
+        <div class="form-group">
+            <label for="clientName">Nombre del cliente:</label>
+            <input type="text" id="clientName" placeholder="Ej: Juan Pérez" required>
+        </div>
+
+        <div class="form-group">
+            <label for="totalBudget">Presupuesto mensual total (CLP):</label>
+            <input type="number" id="totalBudget" placeholder="Ej: 1000000" min="1">
+        </div>
+
+        <div class="channels-header">
+            <span>Canal</span>
+            <span>% Presupuesto</span>
+            <span>CPC (CLP)</span>
+        </div>
+
+        <div class="channel-row">
+            <input type="text" class="channel-name" value="Google Ads" placeholder="Canal 1">
+            <input type="number" class="channel-pct" placeholder="0" min="0" max="100">
+            <input type="number" class="channel-cpc" placeholder="0" min="1">
+        </div>
+        <div class="channel-row">
+            <input type="text" class="channel-name" value="Facebook Ads" placeholder="Canal 2">
+            <input type="number" class="channel-pct" placeholder="0" min="0" max="100">
+            <input type="number" class="channel-cpc" placeholder="0" min="1">
+        </div>
+        <div class="channel-row">
+            <input type="text" class="channel-name" value="Instagram Ads" placeholder="Canal 3">
+            <input type="number" class="channel-pct" placeholder="0" min="0" max="100">
+            <input type="number" class="channel-cpc" placeholder="0" min="1">
+        </div>
+        <div class="channel-row">
+            <input type="text" class="channel-name" value="TikTok Ads" placeholder="Canal 4">
+            <input type="number" class="channel-pct" placeholder="0" min="0" max="100">
+            <input type="number" class="channel-cpc" placeholder="0" min="1">
+        </div>
+        <div class="channel-row">
+            <input type="text" class="channel-name" value="Email Marketing" placeholder="Canal 5">
+            <input type="number" class="channel-pct" placeholder="0" min="0" max="100">
+            <input type="number" class="channel-cpc" placeholder="0" min="1">
+        </div>
+
+        <div id="errorContainer" class="error-box" style="display: none;"></div>
+
+        <button type="button" id="btnCalculate">Calcular distribución</button>
+
+        <div id="resultsArea" class="results-box" style="display: none;">
+            <h3>Resultados de Proyección</h3>
+            <div id="resultsContent"></div>
+            <div id="totalClicksDisplay" class="total-clicks"></div>
+        </div>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+#marketingForm {
+    background: white;
+    max-width: 600px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 { text-align: center; color: #2c3e50; margin-bottom: 5px; }
+.subtitle { text-align: center; color: #7f8c8d; margin-bottom: 25px; }
+
+.form-group { margin-bottom: 15px; display: flex; flex-direction: column; }
+label { font-weight: bold; margin-bottom: 5px; color: #34495e; }
+
+input {
+    padding: 10px;
+    border: 1px solid #dcdde1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.channels-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 10px;
+    font-weight: bold;
+    margin-top: 20px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #eee;
+}
+
+.channel-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Diferenciación de anchos [cite: 42] */
+.channel-pct, .channel-cpc { width: 100%; box-sizing: border-box; }
+
+button {
+    width: 100%;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background 0.3s;
+}
+
+button:hover { background-color: #2980b9; }
+
+.error-box {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 15px;
+    border-radius: 6px;
+    border-left: 5px solid #d32f2f;
+    margin-top: 20px;
+}
+
+.results-box {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #e8f4fd;
+    border-radius: 8px;
+}
+
+.result-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #cfd8dc;
+}
+
+.star-channel {
+    background-color: #fff9c4;
+    border: 2px solid #fbc02d;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.total-clicks {
+    margin-top: 15px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-align: right;
+    color: #2c3e50;
+}
